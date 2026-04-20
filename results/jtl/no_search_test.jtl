@@ -1,0 +1,431 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1776586280576,3910,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,899,346,9,9,null,0,0,903
+1776586283272,1214,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,899,346,9,9,https://httpbin.org/post,1214,0,903
+1776586281576,3473,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,899,346,10,10,null,0,0,1223
+1776586282952,2097,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,899,346,10,10,https://httpbin.org/post,2097,0,1223
+1776586280157,5243,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,2404
+1776586282696,2704,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,2704,0,2404
+1776586282576,3217,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,1363
+1776586284127,1666,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,1666,0,1363
+1776586281076,5015,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,1988
+1776586283823,2268,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,2268,0,1988
+1776586283079,3655,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,928
+1776586285155,1579,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,https://httpbin.org/post,1579,0,928
+1776586286866,315,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,558,164,10,10,https://httpbin.org/get,315,0,0
+1776586285402,315,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,558,164,10,10,null,315,1465,0
+1776586287182,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586284076,3109,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,2452
+1776586284404,2781,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,https://httpbin.org/post,2781,0,2452
+1776586282076,5109,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,2416
+1776586284440,2745,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,https://httpbin.org/post,2745,0,2416
+1776586283576,3689,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,899,346,10,10,null,0,0,825
+1776586286122,1143,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,899,346,10,10,https://httpbin.org/post,1142,0,825
+1776586286048,1255,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,556,162,10,10,https://httpbin.org/get,1255,0,0
+1776586285051,1255,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,556,162,10,10,null,1255,998,0
+1776586287305,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586284576,2994,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,868
+1776586286402,1168,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,https://httpbin.org/post,1167,0,868
+1776586287781,276,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,276,0,0
+1776586286093,276,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,276,1689,0
+1776586288059,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586287522,1381,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,556,162,10,10,https://httpbin.org/get,1381,0,0
+1776586284514,1381,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,556,162,10,10,null,1381,3009,0
+1776586288904,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586289415,327,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,https://httpbin.org/get,327,0,0
+1776586287188,327,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,327,2228,0
+1776586289744,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586289783,320,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1080,382,10,10,https://httpbin.org/post,320,0,0
+1776586288059,320,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1080,382,10,10,null,320,1729,0
+1776586289822,382,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,https://httpbin.org/get,382,0,0
+1776586287571,382,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,382,2252,0
+1776586290206,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586289668,565,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1076,380,10,10,https://httpbin.org/post,565,0,0
+1776586287305,565,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1076,380,10,10,null,565,2364,0
+1776586289370,898,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,https://httpbin.org/get,898,0,0
+1776586287187,898,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,898,2184,0
+1776586290270,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1776586290197,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,880,384,10,10,https://httpbin.org/post,285,0,0
+1776586287182,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,880,384,10,10,null,285,3015,0
+1776586289819,1216,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,1216,0,0
+1776586285795,1216,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,1216,4025,0
+1776586291037,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1776586289650,1405,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,557,164,10,10,https://httpbin.org/get,1405,0,0
+1776586286736,1405,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,557,164,10,10,null,1405,2915,0
+1776586291057,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586290199,1024,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1076,380,10,10,https://httpbin.org/post,1024,0,0
+1776586288905,1024,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1076,380,10,10,null,1024,1295,0
+1776586291236,316,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,556,162,10,10,https://httpbin.org/get,316,0,0
+1776586287266,316,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,556,162,10,10,null,316,3970,0
+1776586291553,0,03_商品搜索模块,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586291853,399,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1069,377,10,10,https://httpbin.org/post,399,0,0
+1776586289744,399,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1069,377,10,10,null,399,2109,0
+1776586292082,309,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1075,380,10,10,https://httpbin.org/post,309,0,0
+1776586290206,309,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1075,380,10,10,null,309,1878,0
+1776586290236,2575,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,899
+1776586291624,1187,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,https://httpbin.org/post,1187,0,899
+1776586292999,294,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1077,381,10,10,https://httpbin.org/post,294,0,0
+1776586291038,294,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1077,381,10,10,null,294,1962,0
+1776586292811,486,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1079,382,10,10,https://httpbin.org/post,486,0,0
+1776586290271,486,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1079,382,10,10,null,486,2541,0
+1776586290484,2998,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,832
+1776586292305,1177,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,https://httpbin.org/post,1177,0,832
+1776586293429,277,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1076,380,10,10,https://httpbin.org/post,277,0,0
+1776586291554,277,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1076,380,10,10,null,277,1876,0
+1776586291225,3130,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,899,346,10,10,null,0,0,929
+1776586292996,1359,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,899,346,10,10,https://httpbin.org/post,1359,0,929
+1776586290109,4600,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,834
+1776586292542,2168,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,2167,0,834
+1776586294791,355,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,879,384,10,10,https://httpbin.org/post,355,0,0
+1776586291058,355,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,879,384,10,10,null,355,3733,0
+1776586292253,3545,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,899,346,10,10,null,0,0,823
+1776586293653,2145,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,899,346,10,10,https://httpbin.org/post,2145,0,823
+1776586295604,331,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,https://httpbin.org/get,331,0,0
+1776586292812,331,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,331,2794,0
+1776586296130,275,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,557,164,10,10,https://httpbin.org/get,274,0,0
+1776586293484,275,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,557,164,10,10,null,274,2647,0
+1776586293299,3176,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,1241
+1776586294955,1520,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,https://httpbin.org/post,1520,0,1241
+1776586292393,4217,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,1925
+1776586294298,2312,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,https://httpbin.org/post,2312,0,1925
+1776586293294,3487,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,958
+1776586295264,1516,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,1516,0,958
+1776586296851,304,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,304,0,0
+1776586294712,304,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,304,2141,0
+1776586293709,4412,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,898,346,10,10,null,0,0,2643
+1776586295193,2927,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,898,346,10,10,https://httpbin.org/post,2927,0,2643
+1776586297966,275,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,879,384,10,10,https://httpbin.org/post,275,0,0
+1776586296406,275,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,879,384,10,10,null,275,1561,0
+1776586297767,643,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1077,381,10,10,https://httpbin.org/post,643,0,0
+1776586295936,643,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1077,381,10,10,null,643,1832,0
+1776586297849,590,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,556,162,10,10,https://httpbin.org/get,590,0,0
+1776586295798,590,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,556,162,10,10,null,590,2052,0
+1776586298040,425,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,556,162,10,10,https://httpbin.org/get,425,0,0
+1776586294356,425,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,556,162,10,10,null,425,3686,0
+1776586297143,1361,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,https://httpbin.org/get,1361,0,0
+1776586296610,1361,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,1361,534,0
+1776586298620,301,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,https://httpbin.org/get,301,0,0
+1776586296476,301,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,301,2144,0
+1776586298854,321,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,321,0,0
+1776586296781,321,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,321,2074,0
+1776586299528,280,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1070,377,10,10,https://httpbin.org/post,280,0,0
+1776586297156,280,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1070,377,10,10,null,280,2373,0
+1776586295147,5244,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,899,346,10,10,null,0,0,2554
+1776586297312,3078,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,899,346,10,10,https://httpbin.org/post,3078,0,2554
+1776586300108,358,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1069,377,10,10,https://httpbin.org/post,358,0,0
+1776586299176,358,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1069,377,10,10,null,358,933,0
+1776586300366,376,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1075,380,10,10,https://httpbin.org/post,376,0,0
+1776586298505,376,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1075,380,10,10,null,376,1861,0
+1776586300538,370,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1080,382,10,10,https://httpbin.org/post,370,0,0
+1776586298440,370,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1080,382,10,10,null,370,2098,0
+1776586298411,3102,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,899,346,10,10,null,0,0,805
+1776586299542,1971,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,899,346,10,10,https://httpbin.org/post,1971,0,805
+1776586301272,305,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,557,164,10,10,https://httpbin.org/get,305,0,0
+1776586298122,305,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,557,164,10,10,null,305,3150,0
+1776586301074,795,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1077,381,10,10,https://httpbin.org/post,794,0,0
+1776586298921,795,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1077,381,10,10,null,794,2153,0
+1776586299810,2479,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,855
+1776586301141,1149,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,1149,0,855
+1776586302491,297,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,556,162,10,10,https://httpbin.org/get,297,0,0
+1776586301515,297,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,556,162,10,10,null,297,977,0
+1776586298242,4876,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,2293
+1776586300545,2574,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,2574,0,2293
+1776586303102,287,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,287,0,0
+1776586302291,287,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,287,812,0
+1776586303226,292,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1076,380,10,10,https://httpbin.org/post,292,0,0
+1776586298466,292,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1076,380,10,10,null,292,4760,0
+1776586303265,397,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,556,162,10,10,https://httpbin.org/get,397,0,0
+1776586300393,397,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,556,162,10,10,null,397,2873,0
+1776586303693,369,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,879,384,10,10,https://httpbin.org/post,369,0,0
+1776586301578,369,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,879,384,10,10,null,369,2115,0
+1776586300468,3867,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,1824
+1776586302230,2105,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,2104,0,1824
+1776586300909,4025,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,1840
+1776586302734,2200,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,https://httpbin.org/post,2200,0,1840
+1776586300744,4266,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,860
+1776586303874,1136,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,1136,0,860
+1776586304791,284,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,556,162,10,10,https://httpbin.org/get,284,0,0
+1776586303120,284,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,556,162,10,10,null,284,1672,0
+1776586304897,274,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1076,380,10,10,https://httpbin.org/post,274,0,0
+1776586302789,274,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1076,380,10,10,null,274,2109,0
+1776586305307,306,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1070,377,10,10,https://httpbin.org/post,306,0,0
+1776586303390,306,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1070,377,10,10,null,306,1919,0
+1776586304063,2575,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,899,346,10,10,null,0,0,843
+1776586304830,1808,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,899,346,10,10,https://httpbin.org/post,1808,0,843
+1776586306424,584,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1076,380,10,10,https://httpbin.org/post,584,0,0
+1776586303663,584,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1076,380,10,10,null,584,2763,0
+1776586306952,281,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1080,382,10,10,https://httpbin.org/post,281,0,0
+1776586305076,281,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1080,382,10,10,null,281,1878,0
+1776586301870,5541,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,1823
+1776586305186,2224,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,2223,0,1823
+1776586306942,534,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,558,164,10,10,https://httpbin.org/get,534,0,0
+1776586305011,534,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,558,164,10,10,null,534,1933,0
+1776586307198,308,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,https://httpbin.org/get,308,0,0
+1776586304935,308,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,308,2265,0
+1776586303519,4271,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,854
+1776586306503,1286,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,https://httpbin.org/post,1286,0,854
+1776586307650,274,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,274,0,0
+1776586304336,274,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,274,3316,0
+1776586305172,3272,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,899,346,10,10,null,0,0,1894
+1776586306236,2207,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,899,346,10,10,https://httpbin.org/post,2207,0,1894
+1776586308523,273,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1075,380,10,10,https://httpbin.org/post,273,0,0
+1776586307507,273,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1075,380,10,10,null,273,1017,0
+1776586308602,298,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,880,384,10,10,https://httpbin.org/post,298,0,0
+1776586307477,298,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,880,384,10,10,null,298,1126,0
+1776586307010,2103,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,861
+1776586307931,1182,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,https://httpbin.org/post,1182,0,861
+1776586308341,846,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,556,162,10,10,https://httpbin.org/get,846,0,0
+1776586306638,846,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,556,162,10,10,null,846,1704,0
+1776586308595,670,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,556,162,10,10,https://httpbin.org/get,670,0,0
+1776586308444,670,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,556,162,10,10,null,670,151,0
+1776586309020,539,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1077,381,10,10,https://httpbin.org/post,539,0,0
+1776586307925,539,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1077,381,10,10,null,539,1096,0
+1776586305615,4248,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,898,346,10,10,null,0,0,820
+1776586308767,1096,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,898,346,10,10,https://httpbin.org/post,1096,0,820
+1776586307235,3218,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,818
+1776586309035,1418,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,https://httpbin.org/post,1418,0,818
+1776586309191,1265,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,10,10,https://httpbin.org/get,1265,0,0
+1776586307411,1265,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,10,10,null,1265,1780,0
+1776586308797,1919,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,793
+1776586309659,1057,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,https://httpbin.org/post,1057,0,793
+1776586310472,262,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,https://httpbin.org/get,262,0,0
+1776586307789,262,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,262,2683,0
+1776586310520,281,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1078,381,10,10,https://httpbin.org/post,281,0,0
+1776586309265,281,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1078,381,10,10,null,281,1254,0
+1776586308901,3368,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,1900
+1776586309698,2571,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,2571,0,1900
+1776586312095,291,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,557,164,10,10,https://httpbin.org/get,291,0,0
+1776586309864,291,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,557,164,10,10,null,291,2231,0
+1776586310803,1714,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,899,346,10,10,null,0,0,1271
+1776586310951,1566,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,899,346,10,10,https://httpbin.org/post,1566,0,1271
+1776586311884,644,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1070,377,10,10,https://httpbin.org/post,644,0,0
+1776586309188,644,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1070,377,10,10,null,644,2696,0
+1776586311433,1282,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,555,162,10,10,https://httpbin.org/get,1282,0,0
+1776586309114,1282,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,555,162,10,10,null,1282,2319,0
+1776586312325,1288,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,https://httpbin.org/get,1288,0,0
+1776586310455,1288,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,1288,1871,0
+1776586313901,299,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,558,164,10,10,https://httpbin.org/get,299,0,0
+1776586312518,299,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,558,164,10,10,null,299,1383,0
+1776586314100,287,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,https://httpbin.org/get,287,0,0
+1776586310718,287,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,287,3383,0
+1776586314364,297,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,879,384,10,10,https://httpbin.org/post,297,0,0
+1776586312387,297,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,879,384,10,10,null,297,1978,0
+1776586314610,367,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1075,380,10,10,https://httpbin.org/post,367,0,0
+1776586312716,367,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1075,380,10,10,null,367,1894,0
+1776586313007,1983,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,556,162,10,10,https://httpbin.org/get,1983,0,0
+1776586312271,1983,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,556,162,10,10,null,1983,736,0
+1776586314891,363,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1075,380,10,10,https://httpbin.org/post,363,0,0
+1776586310735,363,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1075,380,10,10,null,363,4156,0
+1776586309560,5756,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,2545
+1776586312486,2831,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,2831,0,2545
+1776586312529,3158,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,899,346,10,10,null,0,0,1651
+1776586313750,1937,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,899,346,10,10,https://httpbin.org/post,1937,0,1651
+1776586315284,445,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,880,384,10,10,https://httpbin.org/post,445,0,0
+1776586314200,445,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,880,384,10,10,null,445,1086,0
+1776586314503,1699,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1080,382,10,10,https://httpbin.org/post,1699,0,0
+1776586310458,1699,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1080,382,10,10,null,1699,4046,0
+1776586315936,287,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1079,382,10,10,https://httpbin.org/post,287,0,0
+1776586313614,287,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1079,382,10,10,null,287,2324,0
+1776586316739,287,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,556,162,10,10,https://httpbin.org/get,287,0,0
+1776586315687,287,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,556,162,10,10,null,287,1052,0
+1776586314978,2339,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,899,346,10,10,null,0,0,877
+1776586316155,1161,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,899,346,10,10,https://httpbin.org/post,1161,0,877
+1776586317053,677,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1075,380,10,10,https://httpbin.org/post,677,0,0
+1776586314388,677,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1075,380,10,10,null,677,2667,0
+1776586317844,283,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,283,0,0
+1776586315317,283,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,283,2527,0
+1776586314662,3757,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,1978
+1776586316150,2268,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,2268,0,1978
+1776586315254,3535,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,899,346,10,10,null,0,0,1634
+1776586316869,1920,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,899,346,10,10,https://httpbin.org/post,1920,0,1634
+1776586318581,358,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1070,377,10,10,https://httpbin.org/post,358,0,0
+1776586314990,358,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1070,377,10,10,null,358,3593,0
+1776586318468,567,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1077,381,10,10,https://httpbin.org/post,567,0,0
+1776586318127,567,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1077,381,10,10,null,567,341,0
+1776586317594,1517,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,556,162,10,10,https://httpbin.org/get,1516,0,0
+1776586317317,1517,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,556,162,10,10,null,1516,277,0
+1776586319621,377,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,377,0,0
+1776586318419,377,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,377,1203,0
+1776586316224,4223,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,869
+1776586319003,1444,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,1444,0,869
+1776586316203,4565,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,1869
+1776586318512,2256,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,https://httpbin.org/post,2256,0,1869
+1776586315730,5128,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,899,346,10,10,null,0,0,893
+1776586319680,1178,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,899,346,10,10,https://httpbin.org/post,1178,0,893
+1776586320053,934,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1076,380,10,10,https://httpbin.org/post,934,0,0
+1776586317027,934,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1076,380,10,10,null,934,3029,0
+1776586320800,354,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1080,382,10,10,https://httpbin.org/post,354,0,0
+1776586319999,354,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1080,382,10,10,null,354,802,0
+1776586321169,311,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1076,380,10,10,https://httpbin.org/post,311,0,0
+1776586319112,311,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1076,380,10,10,null,311,2058,0
+1776586318940,2720,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,1460
+1776586319853,1807,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,1807,0,1460
+1776586321896,679,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,556,162,10,10,https://httpbin.org/get,679,0,0
+1776586318790,679,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,556,162,10,10,null,679,3106,0
+1776586322706,284,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,556,162,10,10,https://httpbin.org/get,284,0,0
+1776586321661,284,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,556,162,10,10,null,284,1045,0
+1776586319036,4058,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,899,346,10,10,null,0,0,1974
+1776586320842,2252,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,899,346,10,10,https://httpbin.org/post,2252,0,1974
+1776586321753,1494,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,557,164,10,10,https://httpbin.org/get,1494,0,0
+1776586320769,1494,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,557,164,10,10,null,1494,984,0
+1776586317731,5995,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,1204
+1776586321165,2561,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,https://httpbin.org/post,2561,0,1204
+1776586321481,2518,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,899,346,10,10,null,0,0,896
+1776586322829,1170,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,899,346,10,10,https://httpbin.org/post,1170,0,896
+1776586323750,282,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,879,384,10,10,https://httpbin.org/post,282,0,0
+1776586323247,282,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,879,384,10,10,null,282,504,0
+1776586323786,319,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,556,162,10,10,https://httpbin.org/get,319,0,0
+1776586320859,319,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,556,162,10,10,null,319,2928,0
+1776586321156,3082,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,923
+1776586323031,1207,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,1207,0,923
+1776586324380,449,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,556,162,10,10,https://httpbin.org/get,449,0,0
+1776586320448,449,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,556,162,10,10,null,449,3933,0
+1776586324484,540,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,556,162,10,10,https://httpbin.org/get,540,0,0
+1776586323095,540,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,556,162,10,10,null,540,1389,0
+1776586320991,4675,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,899,346,10,10,null,0,0,1637
+1776586323620,2046,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,899,346,10,10,https://httpbin.org/post,2046,0,1637
+1776586324606,1293,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,556,162,10,10,https://httpbin.org/get,1293,0,0
+1776586324000,1293,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,556,162,10,10,null,1293,607,0
+1776586325695,272,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,https://httpbin.org/get,272,0,0
+1776586323727,272,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,272,1969,0
+1776586325749,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1070,377,10,10,https://httpbin.org/post,285,0,0
+1776586322576,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1070,377,10,10,null,285,3174,0
+1776586325811,350,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1076,380,10,10,https://httpbin.org/post,350,0,0
+1776586322990,350,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1076,380,10,10,null,350,2822,0
+1776586324033,2473,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,1474
+1776586324650,1856,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,1856,0,1474
+1776586326298,292,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,558,164,10,10,https://httpbin.org/get,292,0,0
+1776586324239,292,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,558,164,10,10,null,292,2060,0
+1776586326972,415,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,10,10,https://httpbin.org/get,415,0,0
+1776586326507,415,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,10,10,null,415,466,0
+1776586327068,373,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,556,162,10,10,https://httpbin.org/get,373,0,0
+1776586327117,324,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1078,381,10,10,https://httpbin.org/post,324,0,0
+1776586325667,373,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,556,162,10,10,null,373,1401,0
+1776586324106,324,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1078,381,10,10,null,324,3011,0
+1776586327195,289,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1076,380,10,10,https://httpbin.org/post,289,0,0
+1776586324830,289,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1076,380,10,10,null,289,2366,0
+1776586327149,695,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,880,384,10,10,https://httpbin.org/post,695,0,0
+1776586326591,695,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,880,384,10,10,null,695,559,0
+1776586327332,555,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1070,377,10,10,https://httpbin.org/post,555,0,0
+1776586325024,555,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1070,377,10,10,null,555,2309,0
+1776586327245,879,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1076,380,10,10,https://httpbin.org/post,879,0,0
+1776586325900,879,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1076,380,10,10,null,879,1345,0
+1776586328568,353,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1080,382,10,10,https://httpbin.org/post,353,0,0
+1776586327388,353,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1080,382,10,10,null,353,1181,0
+1776586328125,1688,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,874
+1776586328539,1274,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,https://httpbin.org/post,1274,0,874
+1776586328997,948,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1078,381,10,10,https://httpbin.org/post,948,0,0
+1776586327442,948,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1078,381,10,10,null,948,1555,0
+1776586329102,845,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1079,382,10,10,https://httpbin.org/post,845,0,0
+1776586325968,845,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1079,382,10,10,null,845,3135,0
+1776586326035,5330,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,2052
+1776586328856,2509,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,https://httpbin.org/post,2509,0,2052
+1776586327442,3925,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,1281
+1776586328975,2392,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,https://httpbin.org/post,2392,0,1281
+1776586327486,3975,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,866
+1776586329517,1944,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,1944,0,866
+1776586327888,3675,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,899,346,10,10,null,0,0,1230
+1776586329890,1673,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,899,346,10,10,https://httpbin.org/post,1673,0,1230
+1776586326162,6059,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,1157
+1776586330740,1481,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,1481,0,1157
+1776586329946,2791,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,898,346,10,10,null,0,0,955
+1776586331407,1330,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,898,346,10,10,https://httpbin.org/post,1330,0,955
+1776586332511,275,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,555,162,10,10,https://httpbin.org/get,275,0,0
+1776586329814,275,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,555,162,10,10,null,275,2697,0
+1776586328922,4298,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,1580
+1776586331358,1862,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,1862,0,1580
+1776586331837,1675,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,https://httpbin.org/get,1675,0,0
+1776586331366,1675,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,1675,472,0
+1776586333332,289,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,556,162,10,10,https://httpbin.org/get,289,0,0
+1776586331564,289,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,556,162,10,10,null,289,1768,0
+1776586333776,505,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,10,10,https://httpbin.org/get,505,0,0
+1776586333220,505,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,10,10,null,505,556,0
+1776586334129,275,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,556,162,10,10,https://httpbin.org/get,275,0,0
+1776586332222,275,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,556,162,10,10,null,275,1908,0
+1776586334664,277,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,558,164,10,10,https://httpbin.org/get,277,0,0
+1776586331462,277,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,558,164,10,10,null,277,3202,0
+1776586334781,286,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,https://httpbin.org/get,286,0,0
+1776586331368,286,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,286,3414,0
+1776586327845,7533,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,898,346,10,10,null,0,0,1988
+1776586332328,3050,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,898,346,10,10,https://httpbin.org/post,3049,0,1988
+1776586334888,524,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1075,380,10,10,https://httpbin.org/post,524,0,0
+1776586332786,524,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1075,380,10,10,null,524,2103,0
+1776586335277,284,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1075,380,10,10,https://httpbin.org/post,284,0,0
+1776586333513,284,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1075,380,10,10,null,284,1764,0
+1776586335616,289,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1080,382,10,10,https://httpbin.org/post,289,0,0
+1776586333622,289,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1080,382,10,10,null,289,1995,0
+1776586336087,278,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,880,384,10,10,https://httpbin.org/post,277,0,0
+1776586334941,278,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,880,384,10,10,null,277,1146,0
+1776586335562,1453,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,833
+1776586335905,1110,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,https://httpbin.org/post,1110,0,833
+1776586336757,296,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1077,381,10,10,https://httpbin.org/post,296,0,0
+1776586335068,296,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1077,381,10,10,null,296,1690,0
+1776586337025,275,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1070,377,10,10,https://httpbin.org/post,275,0,0
+1776586334405,275,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1070,377,10,10,null,275,2620,0
+1776586335941,1869,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,555,162,10,10,https://httpbin.org/get,1869,0,0
+1776586332739,1869,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,555,162,10,10,null,1869,3203,0
+1776586336925,1292,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1070,377,10,10,https://httpbin.org/post,1292,0,0
+1776586334281,1292,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1070,377,10,10,null,1292,2645,0
+1776586338342,285,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,555,162,10,10,https://httpbin.org/get,285,0,0
+1776586335378,285,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,555,162,10,10,null,285,2965,0
+1776586337302,1700,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,832
+1776586337659,1343,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,1342,0,832
+1776586335413,3649,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,1186
+1776586337599,1463,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,https://httpbin.org/post,1463,0,1186
+1776586336366,2840,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,833
+1776586337936,1270,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,1270,0,833
+1776586339117,316,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,558,164,10,10,https://httpbin.org/get,316,0,0
+1776586339002,316,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,558,164,10,10,null,316,115,0
+1776586339506,278,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,https://httpbin.org/get,278,0,0
+1776586337016,278,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,278,2491,0
+1776586335906,4319,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,1181
+1776586338395,1830,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,1830,0,1181
+1776586340019,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1075,380,10,10,https://httpbin.org/post,285,0,0
+1776586338628,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1075,380,10,10,null,285,1392,0
+1776586329949,10831,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,7593
+1776586332047,8733,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,https://httpbin.org/post,8733,0,7593
+1776586337054,3726,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,829
+1776586339661,1119,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,https://httpbin.org/post,1119,0,829
+1776586340749,283,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,283,0,0
+1776586340226,283,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,283,524,0
+1776586341407,276,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,556,162,10,10,https://httpbin.org/get,276,0,0
+1776586339207,276,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,556,162,10,10,null,276,2201,0
+1776586342050,256,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,555,162,10,10,https://httpbin.org/get,256,0,0
+1776586339063,256,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,555,162,10,10,null,256,2988,0
+1776586340518,1929,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1077,381,10,10,https://httpbin.org/post,1929,0,0
+1776586337811,1929,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1077,381,10,10,null,1929,2707,0
+1776586342159,377,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,880,384,10,10,https://httpbin.org/post,377,0,0
+1776586339433,377,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,880,384,10,10,null,377,2727,0
+1776586338218,4568,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,800
+1776586341670,1116,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,1116,0,800
+1776586340305,2553,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,825
+1776586341711,1147,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,1147,0,825
+1776586342342,587,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1079,382,10,10,https://httpbin.org/post,587,0,0
+1776586339785,587,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1079,382,10,10,null,587,2557,0
+1776586343056,512,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,557,164,10,10,https://httpbin.org/get,512,0,0
+1776586340781,512,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,557,164,10,10,null,512,2276,0
+1776586343603,290,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,https://httpbin.org/get,290,0,0
+1776586340781,290,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,290,2822,0
+1776586344254,298,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,879,384,10,10,https://httpbin.org/post,298,0,0
+1776586343569,298,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,879,384,10,10,null,298,686,0
+1776586344554,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-5,,true,,0,0,10,10,null,0,0,0
+1776586344539,293,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1070,377,9,9,https://httpbin.org/post,293,0,0
+1776586341684,293,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1070,377,9,9,null,293,2856,0
+1776586344833,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-1,,true,,0,0,9,9,null,0,0,0
+1776586345026,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1077,381,8,8,https://httpbin.org/post,285,0,0
+1776586343893,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1077,381,8,8,null,285,1133,0
+1776586342930,2847,01_用户登录模块,200,,jp@gc - Stepping Thread Group 1-2,,true,,899,346,7,7,null,0,0,0
+1776586344585,1192,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,899,346,7,7,https://httpbin.org/post,1192,0,904
+1776586344799,1185,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,6,6,https://httpbin.org/get,1185,0,0
+1776586342859,1185,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,6,6,null,1185,1940,0
+1776586342537,3471,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,5,5,null,0,0,1258
+1776586344450,1558,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,5,5,https://httpbin.org/post,1558,0,1258
+1776586346010,0,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776586345757,278,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1075,380,4,4,https://httpbin.org/post,278,0,0
+1776586342307,278,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1075,380,4,4,null,278,3450,0
+1776586346036,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-7,,true,,0,0,4,4,null,0,0,0
+1776586342448,3859,01_用户登录模块,200,,jp@gc - Stepping Thread Group 1-8,,true,,899,346,3,3,null,0,0,0
+1776586344138,2169,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,899,346,3,3,https://httpbin.org/post,2169,0,1885
+1776586345553,1283,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1075,380,2,2,https://httpbin.org/post,1283,0,0
+1776586341033,1283,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1075,380,2,2,null,1283,4520,0
+1776586345183,1739,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,1,1,https://httpbin.org/get,1739,0,0
+1776586342787,1739,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,1,1,null,1739,2395,0

@@ -1,0 +1,6 @@
+product_id,sku_id,product_name,price,stock
+P001,SKU001,iPhone 15 Pro,8999,100
+P002,SKU002,MacBook Pro M3,14999,50
+P003,SKU003,AirPods Pro 2,1999,200
+P004,SKU004,iPad Air 5,4799,80
+P005,SKU005,Apple Watch S9,2999,150

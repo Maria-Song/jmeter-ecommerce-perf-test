@@ -1,0 +1,433 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1776584617010,2920,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,898,346,8,8,null,0,0,1072
+1776584617806,2124,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,898,346,8,8,https://httpbin.org/post,2124,0,1072
+1776584616087,4741,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,863
+1776584619016,1812,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,1812,0,863
+1776584618510,2634,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,899,346,10,10,null,0,0,849
+1776584620015,1129,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,899,346,10,10,https://httpbin.org/post,1129,0,849
+1776584616511,5049,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,899,346,10,10,null,0,0,2249
+1776584619016,2544,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,899,346,10,10,https://httpbin.org/post,2544,0,2249
+1776584618010,3751,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,832
+1776584620650,1111,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,https://httpbin.org/post,1111,0,832
+1776584619510,2811,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,898,346,10,10,null,0,0,1959
+1776584620083,2238,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,898,346,10,10,https://httpbin.org/post,2238,0,1959
+1776584622356,274,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,555,162,10,10,https://httpbin.org/get,274,0,0
+1776584622323,274,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,555,162,10,10,null,274,34,0
+1776584617510,5395,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,1946
+1776584620605,2300,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,https://httpbin.org/post,2299,0,1946
+1776584619013,3928,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,1458
+1776584621092,1849,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,https://httpbin.org/post,1849,0,1458
+1776584622676,396,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,555,162,10,10,https://httpbin.org/get,396,0,0
+1776584619967,396,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,555,162,10,10,null,396,2710,0
+1776584622991,274,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,556,162,10,10,https://httpbin.org/get,274,0,0
+1776584621563,274,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,556,162,10,10,null,274,1429,0
+1776584620010,3333,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,865
+1776584622154,1189,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,https://httpbin.org/post,1189,0,865
+1776584623501,323,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,https://httpbin.org/get,323,0,0
+1776584621763,323,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,323,1739,0
+1776584624419,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-8,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=3&page=1&size=20,0,0,0
+1776584622631,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-8,,false,,1224,0,10,10,null,0,1789,0
+1776584624213,287,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,558,164,10,10,https://httpbin.org/get,287,0,0
+1776584620831,287,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,558,164,10,10,null,287,3383,0
+1776584623819,728,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,556,162,10,10,https://httpbin.org/get,728,0,0
+1776584621147,728,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,556,162,10,10,null,728,2673,0
+1776584625551,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-2,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=2&page=1&size=20,0,0,0
+1776584623267,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-2,,false,,1224,0,10,10,null,0,2285,0
+1776584624990,579,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,https://httpbin.org/get,579,0,0
+1776584623344,579,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,579,1647,0
+1776584624265,1358,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,https://httpbin.org/get,1358,0,0
+1776584622906,1358,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,1358,1360,0
+1776584620510,5281,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,838
+1776584624000,1791,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,https://httpbin.org/post,1791,0,838
+1776584625835,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-3,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,0,0,0
+1776584623073,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-3,,false,,1225,0,10,10,null,0,2763,0
+1776584625693,286,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,557,164,10,10,https://httpbin.org/get,286,0,0
+1776584622943,286,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,557,164,10,10,null,286,2751,0
+1776584626837,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-6,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=Apple Watch S9&category=2&page=1&size=20,0,0,0
+1776584624548,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-6,,false,,1225,0,10,10,null,0,2289,0
+1776584626876,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-4,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=1&page=1&size=20,0,0,0
+1776584625624,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-4,,false,,1224,0,10,10,null,0,1252,0
+1776584627403,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-9,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,0,0,0
+1776584625571,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-9,,false,,1225,0,10,10,null,0,1833,0
+1776584627375,596,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1075,380,10,10,https://httpbin.org/post,596,0,0
+1776584626878,596,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1075,380,10,10,null,596,500,0
+1776584628003,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-5,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,0,0,0
+1776584623826,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-5,,false,,1221,0,10,10,null,0,4177,0
+1776584626872,1187,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,627,159,10,10,https://httpbin.org/get?keyword=product_name&category=5&page=1&size=20,1187,0,0
+1776584624501,1187,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,627,159,10,10,null,1187,2371,0
+1776584627416,924,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,626,159,10,10,https://httpbin.org/get?keyword=product_name&category=3&page=1&size=20,924,0,0
+1776584625981,924,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,626,159,10,10,null,924,1435,0
+1776584628357,281,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1079,382,10,10,https://httpbin.org/post,281,0,0
+1776584627405,281,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1079,382,10,10,null,281,953,0
+1776584627465,1267,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1075,380,10,10,https://httpbin.org/post,1267,0,0
+1776584624420,1267,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1075,380,10,10,null,1267,3045,0
+1776584628753,397,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,879,384,10,10,https://httpbin.org/post,397,0,0
+1776584628341,397,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,879,384,10,10,null,397,413,0
+1776584628734,502,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1076,380,10,10,https://httpbin.org/post,502,0,0
+1776584625552,502,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1076,380,10,10,null,502,3182,0
+1776584627123,2596,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1079,382,10,10,https://httpbin.org/post,2596,0,0
+1776584625837,2596,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1079,382,10,10,null,2596,1286,0
+1776584628519,1391,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,https://httpbin.org/get,1391,0,0
+1776584625793,1391,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,1391,2726,0
+1776584629012,932,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1078,381,10,10,https://httpbin.org/post,932,0,0
+1776584626838,932,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1078,381,10,10,null,932,2175,0
+1776584630034,289,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,880,384,10,10,https://httpbin.org/post,289,0,0
+1776584628061,289,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,880,384,10,10,null,289,1973,0
+1776584630769,769,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1069,377,10,10,https://httpbin.org/post,768,0,0
+1776584628004,769,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1069,377,10,10,null,768,2765,0
+1776584628640,3253,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,1181
+1776584629272,2621,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,2621,0,1181
+1776584632224,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=4&page=1&size=20,jp@gc - Stepping Thread Group 1-10,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=4&page=1&size=20,0,0,0
+1776584629911,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-10,,false,,1224,0,10,10,null,0,2314,0
+1776584628735,3807,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,899,346,10,10,null,0,0,2616
+1776584629441,3101,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,899,346,10,10,https://httpbin.org/post,3101,0,2616
+1776584632432,277,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1075,380,10,10,https://httpbin.org/post,277,0,0
+1776584632225,277,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1075,380,10,10,null,277,208,0
+1776584627974,5394,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,820
+1776584631990,1378,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,https://httpbin.org/post,1378,0,820
+1776584630324,3137,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,877
+1776584632215,1246,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,https://httpbin.org/post,1246,0,877
+1776584629721,3769,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,825
+1776584632397,1093,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,1093,0,825
+1776584629946,3561,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,899,346,10,10,null,0,0,825
+1776584632406,1101,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,899,346,10,10,https://httpbin.org/post,1101,0,825
+1776584629237,4405,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,836
+1776584631748,1894,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,https://httpbin.org/post,1894,0,836
+1776584633595,258,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,10,10,https://httpbin.org/get,258,0,0
+1776584631895,258,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,10,10,null,258,1701,0
+1776584635156,275,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,275,0,0
+1776584633491,275,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,275,1666,0
+1776584631539,4023,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,899,346,10,10,null,0,0,900
+1776584634033,1529,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,899,346,10,10,https://httpbin.org/post,1529,0,900
+1776584635323,274,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,556,162,10,10,https://httpbin.org/get,274,0,0
+1776584633508,274,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,556,162,10,10,null,274,1816,0
+1776584635775,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-9,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=Apple Watch S9&category=1&page=1&size=20,0,0,0
+1776584633854,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-9,,false,,1225,0,10,10,null,0,1922,0
+1776584635854,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-3,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,0,0,0
+1776584635432,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-3,,false,,1224,0,10,10,null,0,423,0
+1776584635967,275,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1078,381,10,10,https://httpbin.org/post,275,0,0
+1776584635777,275,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1078,381,10,10,null,275,191,0
+1776584636666,338,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,https://httpbin.org/get,338,0,0
+1776584633643,338,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,338,3025,0
+1776584636960,310,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,558,164,10,10,https://httpbin.org/get,310,0,0
+1776584635564,310,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,558,164,10,10,null,310,1397,0
+1776584636595,761,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,https://httpbin.org/get,761,0,0
+1776584633369,761,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,761,3227,0
+1776584637453,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-6,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,0,0,0
+1776584635598,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-6,,false,,1221,0,10,10,null,0,1856,0
+1776584629151,8389,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,899,346,10,10,null,0,0,3118
+1776584633835,3705,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,899,346,10,10,https://httpbin.org/post,3705,0,3118
+1776584637291,279,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,558,164,10,10,https://httpbin.org/get,279,0,0
+1776584632543,279,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,558,164,10,10,null,279,4750,0
+1776584632710,5232,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,831
+1776584635784,2158,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,2158,0,831
+1776584637449,829,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,https://httpbin.org/get,829,0,0
+1776584633462,829,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,829,3988,0
+1776584638294,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=5&page=1&size=20,jp@gc - Stepping Thread Group 1-4,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=5&page=1&size=20,0,0,0
+1776584637356,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-4,,false,,1221,0,10,10,null,0,939,0
+1776584637995,334,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,556,162,10,10,https://httpbin.org/get,334,0,0
+1776584637541,334,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,556,162,10,10,null,334,455,0
+1776584638344,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=5&page=1&size=20,jp@gc - Stepping Thread Group 1-2,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=5&page=1&size=20,0,0,0
+1776584637005,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-2,,false,,1225,0,10,10,null,0,1340,0
+1776584638528,287,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1076,380,10,10,https://httpbin.org/post,287,0,0
+1776584635855,287,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1076,380,10,10,null,287,2675,0
+1776584639144,279,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,627,159,10,10,https://httpbin.org/get?keyword=product_name&category=5&page=1&size=20,279,0,0
+1776584637571,279,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,627,159,10,10,null,279,1574,0
+1776584639619,274,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1070,377,10,10,https://httpbin.org/post,274,0,0
+1776584637454,274,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1070,377,10,10,null,274,2166,0
+1776584636242,3829,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,866
+1776584638893,1178,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,1178,0,866
+1776584639929,278,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,556,162,10,10,https://httpbin.org/get,278,0,0
+1776584637942,278,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,556,162,10,10,null,278,1990,0
+1776584640039,394,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,627,159,10,10,https://httpbin.org/get?keyword=product_name&category=1&page=1&size=20,394,0,0
+1776584637271,394,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,627,159,10,10,null,394,2768,0
+1776584640453,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-7,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=2&page=1&size=20,0,0,0
+1776584638330,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-7,,false,,1224,0,10,10,null,0,2124,0
+1776584640967,287,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,880,384,10,10,https://httpbin.org/post,287,0,0
+1776584639424,287,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,880,384,10,10,null,287,1544,0
+1776584640885,508,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1069,377,10,10,https://httpbin.org/post,508,0,0
+1776584638295,508,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1069,377,10,10,null,508,2591,0
+1776584640941,489,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,10,10,https://httpbin.org/get,489,0,0
+1776584640073,489,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,10,10,null,489,868,0
+1776584641655,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=5&page=1&size=20,jp@gc - Stepping Thread Group 1-1,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=Apple Watch S9&category=5&page=1&size=20,0,0,0
+1776584638279,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-1,,false,,1225,0,10,10,null,0,3377,0
+1776584641759,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=4&page=1&size=20,jp@gc - Stepping Thread Group 1-10,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=4&page=1&size=20,0,0,0
+1776584640210,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-10,,false,,1224,0,10,10,null,0,1550,0
+1776584641486,283,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1079,382,10,10,https://httpbin.org/post,283,0,0
+1776584638345,283,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1079,382,10,10,null,283,3141,0
+1776584638816,3314,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,852
+1776584640935,1195,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,1195,0,852
+1776584642314,278,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1076,380,10,10,https://httpbin.org/post,278,0,0
+1776584641760,278,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1076,380,10,10,null,278,555,0
+1776584642464,309,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1077,381,10,10,https://httpbin.org/post,309,0,0
+1776584641656,309,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1077,381,10,10,null,309,809,0
+1776584639894,2985,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,899,346,10,10,null,0,0,853
+1776584641736,1143,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,899,346,10,10,https://httpbin.org/post,1143,0,853
+1776584641396,1495,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,831
+1776584641771,1120,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,https://httpbin.org/post,1119,0,831
+1776584643015,284,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,880,384,10,10,https://httpbin.org/post,284,0,0
+1776584640433,284,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,880,384,10,10,null,284,2583,0
+1776584644007,1023,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,556,162,10,10,https://httpbin.org/get,1023,0,0
+1776584642880,1023,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,556,162,10,10,null,1023,1127,0
+1776584641256,3919,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,898,346,10,10,null,0,0,881
+1776584644008,1167,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,898,346,10,10,https://httpbin.org/post,1167,0,881
+1776584644189,1113,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,1113,0,0
+1776584642131,1113,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,1113,2058,0
+1776584645431,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-9,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,0,0,0
+1776584641430,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-9,,false,,1225,0,10,10,null,0,4001,0
+1776584645286,294,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,557,164,10,10,https://httpbin.org/get,294,0,0
+1776584642892,294,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,557,164,10,10,null,294,2394,0
+1776584643085,3060,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1076,380,10,10,https://httpbin.org/post,3060,0,0
+1776584640454,3060,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1076,380,10,10,null,3060,2632,0
+1776584643300,3066,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,899,346,10,10,null,0,0,823
+1776584645135,1231,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,899,346,10,10,https://httpbin.org/post,1231,0,823
+1776584646718,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=4&page=1&size=20,jp@gc - Stepping Thread Group 1-6,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=4&page=1&size=20,0,0,0
+1776584645030,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-6,,false,,1221,0,10,10,null,0,1688,0
+1776584646739,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-3,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,0,0,0
+1776584645302,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-3,,false,,1224,0,10,10,null,0,1438,0
+1776584642775,4497,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,1990
+1776584645004,2268,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,2268,0,1990
+1776584642593,4710,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,1644
+1776584644239,3064,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,https://httpbin.org/post,3064,0,1644
+1776584647533,284,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1076,380,10,10,https://httpbin.org/post,284,0,0
+1776584646740,284,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1076,380,10,10,null,284,794,0
+1776584641770,6484,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,3495
+1776584644457,3797,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,https://httpbin.org/post,3797,0,3495
+1776584648094,281,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,556,162,10,10,https://httpbin.org/get,281,0,0
+1776584647273,281,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,556,162,10,10,null,281,821,0
+1776584647582,1499,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,626,159,10,10,https://httpbin.org/get?keyword=product_name&category=1&page=1&size=20,1499,0,0
+1776584645580,1499,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,626,159,10,10,null,1499,2003,0
+1776584649127,294,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,555,162,10,10,https://httpbin.org/get,294,0,0
+1776584645176,294,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,555,162,10,10,null,294,3951,0
+1776584649255,485,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,556,162,10,10,https://httpbin.org/get,485,0,0
+1776584646367,485,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,556,162,10,10,null,485,2889,0
+1776584648579,1204,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1080,382,10,10,https://httpbin.org/post,1204,0,0
+1776584645431,1204,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1080,382,10,10,null,1204,3149,0
+1776584649997,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=5&page=1&size=20,jp@gc - Stepping Thread Group 1-1,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=5&page=1&size=20,0,0,0
+1776584648376,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-1,,false,,1224,0,10,10,null,0,1621,0
+1776584650079,493,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1070,377,10,10,https://httpbin.org/post,493,0,0
+1776584646719,493,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1070,377,10,10,null,493,3361,0
+1776584646146,4679,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,899,346,10,10,null,0,0,861
+1776584649679,1146,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,899,346,10,10,https://httpbin.org/post,1146,0,861
+1776584649365,1647,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,https://httpbin.org/get,1647,0,0
+1776584647304,1647,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,1647,2061,0
+1776584651394,422,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,879,384,10,10,https://httpbin.org/post,422,0,0
+1776584649082,422,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,879,384,10,10,null,422,2312,0
+1776584651468,564,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,https://httpbin.org/get,564,0,0
+1776584648255,564,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,564,3212,0
+1776584651761,362,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1076,380,10,10,https://httpbin.org/post,362,0,0
+1776584649997,362,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1076,380,10,10,null,362,1764,0
+1776584652401,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-8,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,0,0,0
+1776584649421,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-8,,false,,1225,0,10,10,null,0,2980,0
+1776584653070,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=5&page=1&size=20,jp@gc - Stepping Thread Group 1-5,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=5&page=1&size=20,0,0,0
+1776584649741,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-5,,false,,1221,0,10,10,null,0,3329,0
+1776584647819,5662,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,2186
+1776584651016,2465,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,2465,0,2186
+1776584653278,298,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,556,162,10,10,https://httpbin.org/get,298,0,0
+1776584650826,298,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,556,162,10,10,null,298,2452,0
+1776584654173,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-2,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=1&page=1&size=20,0,0,0
+1776584652033,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-2,,false,,1224,0,10,10,null,0,2141,0
+1776584654361,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-10,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=3&page=1&size=20,0,0,0
+1776584651012,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-10,,false,,1225,0,10,10,null,0,3348,0
+1776584654215,272,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1070,377,10,10,https://httpbin.org/post,272,0,0
+1776584653071,272,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1070,377,10,10,null,272,1145,0
+1776584649784,4900,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,842
+1776584652418,2267,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,https://httpbin.org/post,2267,0,842
+1776584654756,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-7,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,0,0,0
+1776584653577,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-7,,false,,1225,0,10,10,null,0,1179,0
+1776584650573,4201,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,865
+1776584652599,2176,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,2176,0,865
+1776584654927,326,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1077,381,10,10,https://httpbin.org/post,326,0,0
+1776584652402,326,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1077,381,10,10,null,326,2526,0
+1776584655080,322,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,558,164,10,10,https://httpbin.org/get,322,0,0
+1776584653484,322,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,558,164,10,10,null,322,1596,0
+1776584652124,3379,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,862
+1776584654327,1176,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,https://httpbin.org/post,1176,0,862
+1776584655462,391,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1079,382,10,10,https://httpbin.org/post,391,0,0
+1776584654361,391,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1079,382,10,10,null,391,1102,0
+1776584651817,4072,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,894
+1776584654656,1233,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,https://httpbin.org/post,1233,0,894
+1776584655811,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1078,381,10,10,https://httpbin.org/post,285,0,0
+1776584654757,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1078,381,10,10,null,285,1055,0
+1776584654825,1694,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,1694,0,0
+1776584654777,1694,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,1694,48,0
+1776584655518,1424,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,https://httpbin.org/get,1424,0,0
+1776584655504,1424,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,1424,14,0
+1776584657137,330,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,https://httpbin.org/get,330,0,0
+1776584654687,330,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,330,2451,0
+1776584655255,2748,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,899,346,10,10,null,0,0,825
+1776584656904,1098,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,899,346,10,10,https://httpbin.org/post,1098,0,825
+1776584655854,2170,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,857
+1776584656754,1269,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,1269,0,857
+1776584658018,282,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,627,159,10,10,https://httpbin.org/get?keyword=product_name&category=1&page=1&size=20,282,0,0
+1776584655402,282,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,627,159,10,10,null,282,2617,0
+1776584658422,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-1,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,0,0,0
+1776584656941,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-1,,false,,1221,0,10,10,null,0,1482,0
+1776584658461,282,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,https://httpbin.org/get,282,0,0
+1776584655890,282,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,282,2573,0
+1776584658830,435,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1075,380,10,10,https://httpbin.org/post,435,0,0
+1776584654174,435,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1075,380,10,10,null,435,4658,0
+1776584659391,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-6,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=2&page=1&size=20,0,0,0
+1776584656519,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-6,,false,,1225,0,10,10,null,0,2873,0
+1776584659539,277,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,880,384,10,10,https://httpbin.org/post,277,0,0
+1776584658300,277,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,880,384,10,10,null,277,1240,0
+1776584660042,279,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1079,382,10,10,https://httpbin.org/post,279,0,0
+1776584659392,279,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1079,382,10,10,null,279,650,0
+1776584660477,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=4&page=1&size=20,jp@gc - Stepping Thread Group 1-9,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=4&page=1&size=20,0,0,0
+1776584657468,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-9,,false,,1224,0,10,10,null,0,3010,0
+1776584654488,6121,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,899,346,10,10,null,0,0,2228
+1776584657912,2696,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,899,346,10,10,https://httpbin.org/post,2696,0,2228
+1776584660009,628,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1069,377,10,10,https://httpbin.org/post,628,0,0
+1776584658423,628,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1069,377,10,10,null,628,1587,0
+1776584656097,4848,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,899,346,10,10,null,0,0,824
+1776584659841,1103,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,899,346,10,10,https://httpbin.org/post,1103,0,824
+1776584660300,717,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,558,164,10,10,https://httpbin.org/get,717,0,0
+1776584658003,717,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,558,164,10,10,null,717,2298,0
+1776584660834,290,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,556,162,10,10,https://httpbin.org/get,290,0,0
+1776584658024,290,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,556,162,10,10,null,290,2810,0
+1776584661227,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-4,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=3&page=1&size=20,0,0,0
+1776584658744,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-4,,false,,1224,0,10,10,null,0,2484,0
+1776584660322,2335,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,874
+1776584660872,1785,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,1785,0,874
+1776584661941,982,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,556,162,10,10,https://httpbin.org/get,982,0,0
+1776584660945,982,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,556,162,10,10,null,982,997,0
+1776584663169,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-10,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=1&page=1&size=20,0,0,0
+1776584661124,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-10,,false,,1224,0,10,10,null,0,2045,0
+1776584663111,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1075,380,10,10,https://httpbin.org/post,285,0,0
+1776584660478,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1075,380,10,10,null,285,2634,0
+1776584663488,426,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,627,159,10,10,https://httpbin.org/get?keyword=product_name&category=4&page=1&size=20,426,0,0
+1776584661018,426,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,627,159,10,10,null,426,2471,0
+1776584663900,275,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,556,162,10,10,https://httpbin.org/get,275,0,0
+1776584660609,275,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,556,162,10,10,null,275,3292,0
+1776584660639,3569,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,899,346,10,10,null,0,0,1864
+1776584661973,2235,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,899,346,10,10,https://httpbin.org/post,2235,0,1864
+1776584659266,5076,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,2161
+1776584661905,2437,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,https://httpbin.org/post,2437,0,2161
+1776584665115,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-7,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=1&page=1&size=20,0,0,0
+1776584662924,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-7,,false,,1225,0,10,10,null,0,2191,0
+1776584659817,5332,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,848
+1776584663983,1166,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,1166,0,848
+1776584663397,1755,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,856
+1776584664016,1136,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,1136,0,856
+1776584665256,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-5,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,0,0,0
+1776584664176,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-5,,false,,1225,0,10,10,null,0,1081,0
+1776584665045,272,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1076,380,10,10,https://httpbin.org/post,272,0,0
+1776584663169,272,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1076,380,10,10,null,272,1877,0
+1776584665008,417,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1075,380,10,10,https://httpbin.org/post,417,0,0
+1776584661228,417,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1075,380,10,10,null,417,3781,0
+1776584665231,261,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,https://httpbin.org/get,261,0,0
+1776584664343,261,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,261,888,0
+1776584665863,309,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,309,0,0
+1776584665150,309,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,309,714,0
+1776584666487,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-2,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,0,0,0
+1776584665493,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-2,,false,,1224,0,10,10,null,0,994,0
+1776584666047,463,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,880,384,10,10,https://httpbin.org/post,463,0,0
+1776584663915,463,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,880,384,10,10,null,463,2133,0
+1776584665825,1028,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,558,164,10,10,https://httpbin.org/get,1028,0,0
+1776584664209,1028,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,558,164,10,10,null,1028,1617,0
+1776584666537,479,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,479,0,0
+1776584666261,755,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1078,381,10,10,https://httpbin.org/post,755,0,0
+1776584662658,479,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,479,3880,0
+1776584665257,755,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1078,381,10,10,null,755,1005,0
+1776584666961,374,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1080,382,10,10,https://httpbin.org/post,374,0,0
+1776584665115,374,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1080,382,10,10,null,374,1847,0
+1776584667165,308,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,10,10,https://httpbin.org/get,308,0,0
+1776584665153,308,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,10,10,null,308,2013,0
+1776584665427,2659,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,899,346,10,10,null,0,0,1002
+1776584666623,1463,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,899,346,10,10,https://httpbin.org/post,1462,0,1002
+1776584668697,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=4&page=1&size=20,jp@gc - Stepping Thread Group 1-6,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=Apple Watch S9&category=4&page=1&size=20,0,0,0
+1776584667017,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-6,,false,,1225,0,10,10,null,0,1680,0
+1776584668874,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-3,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=1&page=1&size=20,0,0,0
+1776584666173,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-3,,false,,1221,0,10,10,null,0,2702,0
+1776584669016,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-9,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=iPhone 15 Pro&category=3&page=1&size=20,0,0,0
+1776584667474,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-9,,false,,1224,0,10,10,null,0,1542,0
+1776584665319,4486,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,1231
+1776584668293,1512,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,https://httpbin.org/post,1512,0,1231
+1776584669575,276,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1075,380,10,10,https://httpbin.org/post,276,0,0
+1776584666488,276,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1075,380,10,10,null,276,3088,0
+1776584669913,297,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,627,159,10,10,https://httpbin.org/get?keyword=product_name&category=4&page=1&size=20,297,0,0
+1776584666854,297,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,627,159,10,10,null,297,3062,0
+1776584670348,281,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1070,377,10,10,https://httpbin.org/post,281,0,0
+1776584668875,281,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1070,377,10,10,null,281,1474,0
+1776584670461,287,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1077,381,10,10,https://httpbin.org/post,287,0,0
+1776584668697,287,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1077,381,10,10,null,287,1764,0
+1776584666511,5148,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,898,346,10,10,null,0,0,842
+1776584669141,2518,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,898,346,10,10,https://httpbin.org/post,2518,0,842
+1776584671510,287,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,556,162,10,10,https://httpbin.org/get,287,0,0
+1776584668087,287,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,556,162,10,10,null,287,3424,0
+1776584671676,682,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,https://httpbin.org/get,682,0,0
+1776584669806,682,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,682,1870,0
+1776584672416,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,jp@gc - Stepping Thread Group 1-4,text,false,,1224,0,10,10,https://httpbin.org/get?keyword=AirPods Pro 2&category=2&page=1&size=20,0,0,0
+1776584671798,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-4,,false,,1224,0,10,10,null,0,618,0
+1776584672189,581,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,880,384,10,10,https://httpbin.org/post,581,0,0
+1776584670213,581,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,880,384,10,10,null,581,1977,0
+1776584670749,2106,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,819
+1776584671763,1092,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,https://httpbin.org/post,1092,0,819
+1776584672838,648,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1076,380,10,10,https://httpbin.org/post,648,0,0
+1776584669016,648,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1076,380,10,10,null,648,3823,0
+1776584673249,277,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,555,162,10,10,https://httpbin.org/get,277,0,0
+1776584671660,277,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,555,162,10,10,null,277,1590,0
+1776584673617,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-10,text,false,,1225,0,10,10,https://httpbin.org/get?keyword=MacBook Pro M3&category=1&page=1&size=20,0,0,0
+1776584672358,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-10,,false,,1225,0,10,10,null,0,1260,0
+1776584673824,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=4&page=1&size=20,jp@gc - Stepping Thread Group 1-8,text,false,,1221,0,10,10,https://httpbin.org/get?keyword=iPad Air 5&category=4&page=1&size=20,0,0,0
+1776584673527,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-8,,false,,1221,0,10,10,null,0,297,0
+1776584667017,6987,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,2233
+1776584670402,3602,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,https://httpbin.org/post,3602,0,2233
+1776584669853,4175,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,825
+1776584672702,1326,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,https://httpbin.org/post,1326,0,825
+1776584672771,1867,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,1202
+1776584673156,1482,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,https://httpbin.org/post,1482,0,1202
+1776584667337,7891,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,4004
+1776584669903,5325,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,https://httpbin.org/post,5325,0,4004
+1776584675278,287,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1076,380,10,10,https://httpbin.org/post,287,0,0
+1776584672417,287,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1076,380,10,10,null,287,2862,0
+1776584675675,410,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1079,382,10,10,https://httpbin.org/post,409,0,0
+1776584673618,410,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1079,382,10,10,null,409,2057,0
+1776584670630,5872,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,899,346,10,10,null,0,0,1611
+1776584674563,1939,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,899,346,10,10,https://httpbin.org/post,1939,0,1611
+1776584673487,3445,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,899,346,10,10,null,0,0,857
+1776584675609,1323,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,899,346,10,10,https://httpbin.org/post,1323,0,857
+1776584676288,975,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,https://httpbin.org/get,975,0,0
+1776584672856,975,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,975,3432,0
+1776584677012,371,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,https://httpbin.org/get,371,0,0
+1776584674639,371,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,371,2372,0
+1776584677149,284,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,557,164,10,10,https://httpbin.org/get,284,0,0
+1776584675230,284,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,557,164,10,10,null,284,1918,0
+1776584677796,290,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,https://httpbin.org/get,290,0,0
+1776584674005,290,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,290,3790,0
+1776584677836,272,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,https://httpbin.org/get,272,0,0
+1776584674029,272,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,272,3807,0
+1776584675567,2738,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,899,346,10,10,null,0,0,897
+1776584677121,1185,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,899,346,10,10,https://httpbin.org/post,1185,0,897
+1776584678223,284,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,556,162,10,10,https://httpbin.org/get,284,0,0
+1776584676504,284,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,556,162,10,10,null,284,1720,0
+1776584676085,3286,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,899,346,10,10,null,0,0,855
+1776584677156,2216,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,899,346,10,10,https://httpbin.org/post,2216,0,855
+1776584679373,0,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584679512,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=AirPods Pro 2&category=4&page=1&size=20,jp@gc - Stepping Thread Group 1-6,text,false,,1224,0,9,9,https://httpbin.org/get?keyword=AirPods Pro 2&category=4&page=1&size=20,0,0,0
+1776584677264,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-6,,false,,1224,0,9,9,null,0,2249,0
+1776584679513,0,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584679883,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 38: https://httpbin.org/get?keyword=iPhone 15 Pro&category=5&page=1&size=20,jp@gc - Stepping Thread Group 1-2,text,false,,1224,0,8,8,https://httpbin.org/get?keyword=iPhone 15 Pro&category=5&page=1&size=20,0,0,0
+1776584678109,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-2,,false,,1224,0,8,8,null,0,1775,0
+1776584679884,0,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584679966,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 36: https://httpbin.org/get?keyword=iPad Air 5&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-1,text,false,,1221,0,7,7,https://httpbin.org/get?keyword=iPad Air 5&category=3&page=1&size=20,0,0,0
+1776584677384,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-1,,false,,1221,0,7,7,null,0,2583,0
+1776584679967,0,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584680093,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 39: https://httpbin.org/get?keyword=MacBook Pro M3&category=1&page=1&size=20,jp@gc - Stepping Thread Group 1-3,text,false,,1225,0,6,6,https://httpbin.org/get?keyword=MacBook Pro M3&category=1&page=1&size=20,0,0,0
+1776584678508,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-3,,false,,1225,0,6,6,null,0,1585,0
+1776584680093,0,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584679397,720,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,556,162,5,5,https://httpbin.org/get,720,0,0
+1776584676934,720,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,556,162,5,5,null,720,2464,0
+1776584680118,0,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584680318,395,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,626,159,4,4,https://httpbin.org/get?keyword=product_name&category=3&page=1&size=20,395,0,0
+1776584677434,395,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,626,159,4,4,null,395,2884,0
+1776584680713,0,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1776584680783,0,03_搜索商品,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 37: https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,jp@gc - Stepping Thread Group 1-5,text,false,,1225,0,3,3,https://httpbin.org/get?keyword=Apple Watch S9&category=3&page=1&size=20,0,0,0
+1776584678086,0,03_商品搜索模块,,"Number of samples in transaction : 1, number of failing samples : 1",jp@gc - Stepping Thread Group 1-5,,false,,1225,0,3,3,null,0,2698,0
+1776584680784,0,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584680080,858,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,558,164,2,2,https://httpbin.org/get,858,0,0
+1776584678307,858,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,558,164,2,2,null,858,1773,0
+1776584680938,0,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776584674692,6848,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1069,377,1,1,https://httpbin.org/post,6848,0,0
+1776584673824,6848,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1069,377,1,1,null,6848,869,0
+1776584681541,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-8,,true,,0,0,1,1,null,0,0,0

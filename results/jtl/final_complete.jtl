@@ -1,0 +1,479 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1776661033034,2640,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,897,346,7,7,null,0,0,280
+1776661034915,759,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,897,346,7,7,http://httpbin.org/post,759,0,280
+1776661034034,2498,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,897,346,8,8,null,0,0,1346
+1776661034499,2033,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,897,346,8,8,http://httpbin.org/post,2033,0,1346
+1776661034534,2669,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,276
+1776661036133,1070,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,http://httpbin.org/post,1070,0,276
+1776661037243,275,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,554,162,10,10,http://httpbin.org/get,275,0,0
+1776661036534,275,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,554,162,10,10,null,275,710,0
+1776661036033,1562,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,898,346,10,10,null,0,0,278
+1776661037018,577,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,898,346,10,10,http://httpbin.org/post,577,0,278
+1776661035034,2787,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,897,346,10,10,null,0,0,290
+1776661037280,541,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,897,346,10,10,http://httpbin.org/post,541,0,290
+1776661032611,5340,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,897,346,10,10,null,0,0,279
+1776661034977,2974,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,897,346,10,10,http://httpbin.org/post,2974,0,279
+1776661036532,2028,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,1304
+1776661036947,1613,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,http://httpbin.org/post,1613,0,1304
+1776661038194,387,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,http://httpbin.org/get,387,0,0
+1776661037204,387,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,387,990,0
+1776661037244,1405,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,554,162,10,10,http://httpbin.org/get,1405,0,0
+1776661035708,1405,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,554,162,10,10,null,1405,1537,0
+1776661039048,287,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,670,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=4&size=20&sort=sales_desc,287,0,0
+1776661037519,287,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,670,176,10,10,null,287,1529,0
+1776661039188,282,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,555,162,10,10,http://httpbin.org/get,282,0,0
+1776661037598,282,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,555,162,10,10,null,282,1590,0
+1776661033535,6029,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,897,346,10,10,null,0,0,1289
+1776661037981,1584,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,897,346,10,10,http://httpbin.org/post,1584,0,1289
+1776661035536,4164,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,1293
+1776661036944,2756,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,http://httpbin.org/post,2756,0,1293
+1776661039680,283,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,671,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=2&size=20&sort=sales_desc,283,0,0
+1776661039472,283,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,671,176,10,10,null,283,209,0
+1776661039654,395,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,554,162,10,10,http://httpbin.org/get,395,0,0
+1776661039567,395,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,554,162,10,10,null,395,88,0
+1776661039856,294,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,556,164,10,10,http://httpbin.org/get,294,0,0
+1776661037954,294,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,556,164,10,10,null,294,1903,0
+1776661038218,2321,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,554,162,10,10,http://httpbin.org/get,2321,0,0
+1776661037824,2321,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,554,162,10,10,null,2321,395,0
+1776661037034,4075,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,897,346,10,10,null,0,0,272
+1776661038883,2227,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,897,346,10,10,http://httpbin.org/post,2227,0,272
+1776661041028,273,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,665,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=1&size=20&sort=sales_desc,273,0,0
+1776661038582,273,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,665,173,10,10,null,273,2447,0
+1776661041169,385,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,670,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=2&size=20&sort=sales_desc,385,0,0
+1776661038652,385,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,670,176,10,10,null,385,2518,0
+1776661041328,327,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,668,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=2&size=20&sort=sales_desc,327,0,0
+1776661040152,327,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,668,175,10,10,null,327,1177,0
+1776661041049,630,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,http://httpbin.org/get,630,0,0
+1776661038563,630,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,630,2487,0
+1776661041763,335,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,672,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=3&size=20&sort=sales_desc,335,0,0
+1776661040051,335,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,672,177,10,10,null,335,1713,0
+1776661042414,277,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1069,377,10,10,http://httpbin.org/post,277,0,0
+1776661041302,277,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1069,377,10,10,null,277,1115,0
+1776661042441,370,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,557,164,10,10,http://httpbin.org/get,369,0,0
+1776661039703,370,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,557,164,10,10,null,369,2739,0
+1776661042689,281,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,672,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=3&size=20&sort=sales_desc,281,0,0
+1776661040540,281,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,672,177,10,10,null,281,2151,0
+1776661042799,313,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,554,162,10,10,http://httpbin.org/get,312,0,0
+1776661041111,313,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,554,162,10,10,null,312,1689,0
+1776661042974,302,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,878,384,10,10,http://httpbin.org/post,302,0,0
+1776661041656,302,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,878,384,10,10,null,302,1319,0
+1776661043181,634,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1075,380,10,10,http://httpbin.org/post,634,0,0
+1776661039965,634,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1075,380,10,10,null,634,3218,0
+1776661043852,288,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1074,380,10,10,http://httpbin.org/post,288,0,0
+1776661041555,288,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1074,380,10,10,null,288,2299,0
+1776661044389,323,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1078,382,10,10,http://httpbin.org/post,323,0,0
+1776661042099,323,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1078,382,10,10,null,323,2292,0
+1776661042723,2110,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1074,380,10,10,http://httpbin.org/post,2110,0,0
+1776661039336,2110,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1074,380,10,10,null,2110,3389,0
+1776661045028,282,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,673,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=4&size=20&sort=sales_desc,282,0,0
+1776661041680,282,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,673,177,10,10,null,282,3351,0
+1776661045267,292,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,669,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=4&size=20&sort=sales_desc,292,0,0
+1776661042811,292,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,669,175,10,10,null,292,2456,0
+1776661042693,3170,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,898,346,10,10,null,0,0,1296
+1776661043978,1885,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,898,346,10,10,http://httpbin.org/post,1885,0,1296
+1776661045502,647,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1076,381,10,10,http://httpbin.org/post,647,0,0
+1776661042971,647,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1076,381,10,10,null,647,2532,0
+1776661044141,2033,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,275
+1776661045610,564,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,http://httpbin.org/post,563,0,275
+1776661045988,284,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,670,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=4&size=20&sort=sales_desc,284,0,0
+1776661043112,284,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,670,176,10,10,null,284,2877,0
+1776661043277,3470,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,897,346,10,10,null,0,0,300
+1776661046153,594,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,897,346,10,10,http://httpbin.org/post,594,0,300
+1776661043818,2938,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,897,346,10,10,null,0,0,270
+1776661046129,627,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,897,346,10,10,http://httpbin.org/post,627,0,270
+1776661046747,488,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1079,382,10,10,http://httpbin.org/post,488,0,0
+1776661045312,488,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1079,382,10,10,null,488,1436,0
+1776661046150,1488,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,897,346,10,10,null,0,0,283
+1776661047009,629,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,897,346,10,10,http://httpbin.org/post,629,0,283
+1776661047171,479,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,554,162,10,10,http://httpbin.org/get,479,0,0
+1776661046748,479,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,554,162,10,10,null,479,423,0
+1776661047435,429,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,879,384,10,10,http://httpbin.org/post,429,0,0
+1776661045560,429,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,879,384,10,10,null,429,1876,0
+1776661044835,3116,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,292
+1776661047382,569,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,http://httpbin.org/post,569,0,292
+1776661044713,3252,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,898,346,10,10,null,0,0,324
+1776661047350,615,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,898,346,10,10,http://httpbin.org/post,615,0,324
+1776661047708,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1074,380,10,10,http://httpbin.org/post,285,0,0
+1776661046273,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1074,380,10,10,null,285,1436,0
+1776661047475,553,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,555,162,10,10,http://httpbin.org/get,553,0,0
+1776661045865,553,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,555,162,10,10,null,553,1611,0
+1776661049464,552,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,672,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=1&size=20&sort=sales_desc,552,0,0
+1776661047650,552,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,672,177,10,10,null,552,1816,0
+1776661047866,2230,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,277
+1776661048366,1730,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,http://httpbin.org/post,1730,0,277
+1776661049935,301,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,556,164,10,10,http://httpbin.org/get,301,0,0
+1776661046758,301,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,556,164,10,10,null,301,3178,0
+1776661049847,404,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,554,162,10,10,http://httpbin.org/get,404,0,0
+1776661047639,404,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,554,162,10,10,null,404,2209,0
+1776661047236,3056,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,280
+1776661049730,562,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,http://httpbin.org/post,562,0,280
+1776661047994,2414,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,278
+1776661049851,557,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,http://httpbin.org/post,557,0,278
+1776661050394,307,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,555,162,10,10,http://httpbin.org/get,307,0,0
+1776661047966,307,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,555,162,10,10,null,307,2429,0
+1776661049888,1329,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,665,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=3&size=20&sort=sales_desc,1328,0,0
+1776661048029,1329,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,665,173,10,10,null,1328,1859,0
+1776661050940,293,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,http://httpbin.org/get,293,0,0
+1776661047953,293,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,293,2988,0
+1776661049792,1485,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,http://httpbin.org/get,1485,0,0
+1776661046175,1485,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,1485,3618,0
+1776661051224,293,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,557,164,10,10,http://httpbin.org/get,292,0,0
+1776661050097,293,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,557,164,10,10,null,292,1127,0
+1776661052031,283,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,http://httpbin.org/get,283,0,0
+1776661050409,283,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,283,1623,0
+1776661052243,278,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,671,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=2&size=20&sort=sales_desc,278,0,0
+1776661051278,278,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,671,176,10,10,null,278,965,0
+1776661052396,351,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,664,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=3&size=20&sort=sales_desc,351,0,0
+1776661050252,351,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,664,173,10,10,null,351,2145,0
+1776661053328,282,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,669,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=2&size=20&sort=sales_desc,281,0,0
+1776661051518,282,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,669,175,10,10,null,281,1810,0
+1776661052454,1169,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,673,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=5&size=20&sort=sales_desc,1169,0,0
+1776661050702,1169,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,673,177,10,10,null,1169,1752,0
+1776661053224,610,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1076,381,10,10,http://httpbin.org/post,609,0,0
+1776661050019,610,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1076,381,10,10,null,609,3205,0
+1776661052924,1044,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1075,380,10,10,http://httpbin.org/post,1043,0,0
+1776661052521,1044,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1075,380,10,10,null,1043,404,0
+1776661052929,1078,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,http://httpbin.org/get,1078,0,0
+1776661050293,1078,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,1078,2636,0
+1776661053890,757,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1079,382,10,10,http://httpbin.org/post,757,0,0
+1776661053623,757,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1079,382,10,10,null,757,268,0
+1776661054507,282,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,671,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=5&size=20&sort=sales_desc,282,0,0
+1776661051235,282,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,671,176,10,10,null,282,3272,0
+1776661054782,322,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,668,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=2&size=20&sort=sales_desc,322,0,0
+1776661050237,322,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,668,175,10,10,null,322,4546,0
+1776661055080,282,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1075,380,10,10,http://httpbin.org/post,282,0,0
+1776661054789,282,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1075,380,10,10,null,282,291,0
+1776661055331,290,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1068,377,10,10,http://httpbin.org/post,290,0,0
+1776661052748,290,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1068,377,10,10,null,290,2584,0
+1776661055478,274,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1069,377,10,10,http://httpbin.org/post,274,0,0
+1776661051218,274,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1069,377,10,10,null,274,4262,0
+1776661055085,687,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,671,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=5&size=20&sort=sales_desc,687,0,0
+1776661052315,687,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,671,176,10,10,null,687,2770,0
+1776661053835,3010,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,285
+1776661056268,577,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,http://httpbin.org/post,577,0,285
+1776661053969,3068,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,898,346,10,10,null,0,0,282
+1776661056467,570,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,898,346,10,10,http://httpbin.org/post,570,0,282
+1776661057236,282,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,878,384,10,10,http://httpbin.org/post,282,0,0
+1776661055105,282,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,878,384,10,10,null,282,2132,0
+1776661057244,280,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,879,384,10,10,http://httpbin.org/post,280,0,0
+1776661053610,280,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,879,384,10,10,null,280,3635,0
+1776661055623,2002,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,295
+1776661057033,592,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,http://httpbin.org/post,592,0,295
+1776661055363,2329,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,897,346,10,10,null,0,0,273
+1776661057146,546,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,897,346,10,10,http://httpbin.org/post,546,0,273
+1776661057529,283,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,673,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=1&size=20&sort=sales_desc,283,0,0
+1776661054007,283,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,673,177,10,10,null,283,3522,0
+1776661057770,403,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,555,162,10,10,http://httpbin.org/get,403,0,0
+1776661057039,403,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,555,162,10,10,null,403,732,0
+1776661057519,1150,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,897,346,10,10,null,0,0,769
+1776661057564,1105,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,897,346,10,10,http://httpbin.org/post,1105,0,769
+1776661055754,3017,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,897,346,10,10,null,0,0,277
+1776661057088,1683,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,897,346,10,10,http://httpbin.org/post,1683,0,277
+1776661057525,1348,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,288
+1776661058316,557,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,http://httpbin.org/post,557,0,288
+1776661058626,273,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,http://httpbin.org/get,273,0,0
+1776661056847,273,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,273,1779,0
+1776661054648,4685,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,897,346,10,10,null,0,0,1277
+1776661057505,1828,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,897,346,10,10,http://httpbin.org/post,1828,0,1277
+1776661059061,463,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1075,380,10,10,http://httpbin.org/post,463,0,0
+1776661055772,463,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1075,380,10,10,null,463,3289,0
+1776661059849,289,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,557,164,10,10,http://httpbin.org/get,289,0,0
+1776661057626,289,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,557,164,10,10,null,289,2223,0
+1776661059861,291,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,554,162,10,10,http://httpbin.org/get,291,0,0
+1776661058671,291,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,554,162,10,10,null,291,1191,0
+1776661059934,282,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1077,381,10,10,http://httpbin.org/post,282,0,0
+1776661057812,282,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1077,381,10,10,null,282,2122,0
+1776661060436,282,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,554,162,10,10,http://httpbin.org/get,282,0,0
+1776661058772,282,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,554,162,10,10,null,282,1665,0
+1776661060849,294,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,554,162,10,10,http://httpbin.org/get,294,0,0
+1776661057693,294,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,554,162,10,10,null,294,3156,0
+1776661061166,286,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,555,162,10,10,http://httpbin.org/get,286,0,0
+1776661058874,286,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,555,162,10,10,null,286,2293,0
+1776661061589,412,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,669,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=2&size=20&sort=sales_desc,412,0,0
+1776661060139,412,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,669,175,10,10,null,412,1451,0
+1776661061778,278,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,554,162,10,10,http://httpbin.org/get,278,0,0
+1776661059334,278,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,554,162,10,10,null,278,2445,0
+1776661061978,289,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,673,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=3&size=20&sort=sales_desc,289,0,0
+1776661058899,289,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,673,177,10,10,null,289,3080,0
+1776661061968,312,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,672,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=5&size=20&sort=sales_desc,312,0,0
+1776661061143,312,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,672,177,10,10,null,312,825,0
+1776661061115,1471,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,671,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=2&size=20&sort=sales_desc,1471,0,0
+1776661058174,1471,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,671,176,10,10,null,1471,2941,0
+1776661062321,273,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,664,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=4&size=20&sort=sales_desc,273,0,0
+1776661062057,273,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,664,173,10,10,null,273,265,0
+1776661062682,295,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,672,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=4&size=20&sort=sales_desc,295,0,0
+1776661060153,295,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,672,177,10,10,null,295,2530,0
+1776661062877,278,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,670,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=3&size=20&sort=sales_desc,278,0,0
+1776661060719,278,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,670,176,10,10,null,278,2159,0
+1776661059525,3712,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,281
+1776661062648,589,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,http://httpbin.org/post,589,0,281
+1776661063188,313,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,879,384,10,10,http://httpbin.org/post,313,0,0
+1776661062002,313,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,879,384,10,10,null,313,1187,0
+1776661060217,3469,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,285
+1776661063116,570,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,http://httpbin.org/post,570,0,285
+1776661063792,341,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,http://httpbin.org/get,341,0,0
+1776661063687,341,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,341,105,0
+1776661064247,591,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1079,382,10,10,http://httpbin.org/post,591,0,0
+1776661062268,591,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1079,382,10,10,null,591,1980,0
+1776661064971,280,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1076,381,10,10,http://httpbin.org/post,280,0,0
+1776661062281,280,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1076,381,10,10,null,280,2690,0
+1776661065091,276,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1074,380,10,10,http://httpbin.org/post,276,0,0
+1776661063156,276,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1074,380,10,10,null,276,1936,0
+1776661064839,557,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,273
+1776661064848,548,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,http://httpbin.org/post,548,0,273
+1776661065177,283,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1075,380,10,10,http://httpbin.org/post,283,0,0
+1776661062587,283,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1075,380,10,10,null,283,2591,0
+1776661065186,280,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,http://httpbin.org/get,280,0,0
+1776661063239,280,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,280,1947,0
+1776661065307,285,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,671,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=2&size=20&sort=sales_desc,285,0,0
+1776661061453,285,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,671,176,10,10,null,285,3855,0
+1776661065081,625,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1068,377,10,10,http://httpbin.org/post,625,0,0
+1776661062595,625,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1068,377,10,10,null,625,2487,0
+1776661065540,294,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,673,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=4&size=20&sort=sales_desc,294,0,0
+1776661064133,294,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,673,177,10,10,null,294,1408,0
+1776661063503,2721,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,897,346,10,10,null,0,0,304
+1776661065601,623,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,897,346,10,10,http://httpbin.org/post,623,0,304
+1776661066412,278,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,http://httpbin.org/get,278,0,0
+1776661065397,278,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,278,1016,0
+1776661066640,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1078,382,10,10,http://httpbin.org/post,285,0,0
+1776661062978,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1078,382,10,10,null,285,3662,0
+1776661067005,368,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,556,164,10,10,http://httpbin.org/get,367,0,0
+1776661066225,368,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,556,164,10,10,null,367,780,0
+1776661065461,2003,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,897,346,10,10,null,0,0,272
+1776661066913,551,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,897,346,10,10,http://httpbin.org/post,551,0,272
+1776661065368,2606,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,897,346,10,10,null,0,0,286
+1776661067394,580,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,897,346,10,10,http://httpbin.org/post,580,0,286
+1776661067698,285,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,671,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=1&size=20&sort=sales_desc,285,0,0
+1776661066691,285,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,671,176,10,10,null,285,1008,0
+1776661067643,381,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,665,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=1&size=20&sort=sales_desc,381,0,0
+1776661065466,381,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,665,173,10,10,null,381,2178,0
+1776661067764,291,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1075,380,10,10,http://httpbin.org/post,291,0,0
+1776661065593,291,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1075,380,10,10,null,291,2171,0
+1776661067936,280,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,554,162,10,10,http://httpbin.org/get,280,0,0
+1776661067465,280,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,554,162,10,10,null,280,471,0
+1776661065707,2573,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,897,346,10,10,null,0,0,298
+1776661067547,733,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,897,346,10,10,http://httpbin.org/post,733,0,298
+1776661065251,3460,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,897,346,10,10,null,0,0,293
+1776661068122,589,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,897,346,10,10,http://httpbin.org/post,589,0,293
+1776661068480,284,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1077,381,10,10,http://httpbin.org/post,284,0,0
+1776661065835,284,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1077,381,10,10,null,284,2646,0
+1776661069268,284,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,554,162,10,10,http://httpbin.org/get,284,0,0
+1776661068712,284,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,554,162,10,10,null,284,556,0
+1776661068056,1555,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,897,346,10,10,null,0,0,280
+1776661069075,536,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,897,346,10,10,http://httpbin.org/post,536,0,280
+1776661069466,329,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,554,162,10,10,http://httpbin.org/get,329,0,0
+1776661067975,329,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,554,162,10,10,null,329,1492,0
+1776661069444,463,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,668,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=4&size=20&sort=sales_desc,463,0,0
+1776661067373,463,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,668,175,10,10,null,463,2071,0
+1776661068765,2039,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,897,346,10,10,null,0,0,276
+1776661070209,595,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,897,346,10,10,http://httpbin.org/post,594,0,276
+1776661066927,4187,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,897,346,10,10,null,0,0,280
+1776661070544,570,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,897,346,10,10,http://httpbin.org/post,570,0,280
+1776661071303,289,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,664,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=5&size=20&sort=sales_desc,289,0,0
+1776661071294,298,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1075,380,10,10,http://httpbin.org/post,298,0,0
+1776661068216,289,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,664,173,10,10,null,289,3087,0
+1776661067984,298,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1075,380,10,10,null,298,3310,0
+1776661071492,443,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1069,377,10,10,http://httpbin.org/post,443,0,0
+1776661068025,443,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1069,377,10,10,null,443,3468,0
+1776661071828,281,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,672,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=2&size=20&sort=sales_desc,281,0,0
+1776661069553,281,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,672,177,10,10,null,281,2276,0
+1776661071981,289,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,554,162,10,10,http://httpbin.org/get,289,0,0
+1776661068281,289,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,554,162,10,10,null,289,3700,0
+1776661072550,293,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,878,384,10,10,http://httpbin.org/post,293,0,0
+1776661069907,293,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,878,384,10,10,null,293,2644,0
+1776661072236,886,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,554,162,10,10,http://httpbin.org/get,885,0,0
+1776661069612,886,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,554,162,10,10,null,885,2624,0
+1776661072844,1160,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,286
+1776661073435,569,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,http://httpbin.org/post,569,0,286
+1776661073878,287,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,670,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=2&size=20&sort=sales_desc,287,0,0
+1776661069796,287,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,670,176,10,10,null,287,4083,0
+1776661073816,508,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,672,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=5&size=20&sort=sales_desc,508,0,0
+1776661072271,508,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,672,177,10,10,null,508,1546,0
+1776661073262,1069,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,556,164,10,10,http://httpbin.org/get,1069,0,0
+1776661071116,1069,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,556,164,10,10,null,1069,2147,0
+1776661074135,277,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1068,377,10,10,http://httpbin.org/post,277,0,0
+1776661071592,277,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1068,377,10,10,null,277,2544,0
+1776661071593,2917,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,283
+1776661073945,565,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,http://httpbin.org/post,565,0,283
+1776661074068,514,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,554,162,10,10,http://httpbin.org/get,514,0,0
+1776661070804,514,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,554,162,10,10,null,514,3265,0
+1776661073783,1049,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1078,382,10,10,http://httpbin.org/post,1049,0,0
+1776661072110,1049,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1078,382,10,10,null,1049,1674,0
+1776661074823,276,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,670,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=5&size=20&sort=sales_desc,276,0,0
+1776661073122,276,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,670,176,10,10,null,276,1702,0
+1776661071936,3231,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,897,346,10,10,null,0,0,269
+1776661074523,644,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,897,346,10,10,http://httpbin.org/post,644,0,269
+1776661075090,310,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,672,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=4&size=20&sort=sales_desc,310,0,0
+1776661074583,310,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,672,177,10,10,null,310,507,0
+1776661075192,288,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,http://httpbin.org/get,288,0,0
+1776661074511,288,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,288,682,0
+1776661074414,2036,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,897,346,10,10,null,0,0,281
+1776661075841,609,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,897,346,10,10,http://httpbin.org/post,609,0,281
+1776661076222,289,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,http://httpbin.org/get,289,0,0
+1776661074005,289,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,289,2218,0
+1776661074833,2447,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,897,346,10,10,null,0,0,274
+1776661076387,893,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,897,346,10,10,http://httpbin.org/post,892,0,274
+1776661074373,2956,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,668,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=2&size=20&sort=sales_desc,2956,0,0
+1776661074332,2956,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,668,175,10,10,null,2956,41,0
+1776661077254,292,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1074,380,10,10,http://httpbin.org/post,292,0,0
+1776661074166,292,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1074,380,10,10,null,292,3089,0
+1776661077001,774,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1078,382,10,10,http://httpbin.org/post,773,0,0
+1776661075400,774,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1078,382,10,10,null,773,1601,0
+1776661077577,378,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1076,381,10,10,http://httpbin.org/post,377,0,0
+1776661074325,378,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1076,381,10,10,null,377,3252,0
+1776661077792,287,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,671,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=5&size=20&sort=sales_desc,287,0,0
+1776661075481,287,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,671,176,10,10,null,287,2312,0
+1776661077700,459,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,878,384,10,10,http://httpbin.org/post,459,0,0
+1776661077329,459,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,878,384,10,10,null,459,372,0
+1776661078066,357,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1074,380,10,10,http://httpbin.org/post,356,0,0
+1776661075100,357,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1074,380,10,10,null,356,2966,0
+1776661078670,287,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,673,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=3&size=20&sort=sales_desc,287,0,0
+1776661076512,287,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,673,177,10,10,null,287,2159,0
+1776661077813,1341,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,554,162,10,10,http://httpbin.org/get,1341,0,0
+1776661075168,1341,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,554,162,10,10,null,1341,2646,0
+1776661078797,425,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,554,162,10,10,http://httpbin.org/get,425,0,0
+1776661077281,425,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,554,162,10,10,null,425,1516,0
+1776661077547,1978,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,897,346,10,10,null,0,0,278
+1776661078570,955,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,897,346,10,10,http://httpbin.org/post,955,0,278
+1776661078424,1173,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,898,346,10,10,null,0,0,284
+1776661079015,582,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,898,346,10,10,http://httpbin.org/post,582,0,284
+1776661078160,1613,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,898,346,10,10,null,0,0,287
+1776661078914,859,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,898,346,10,10,http://httpbin.org/post,859,0,287
+1776661079509,279,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1075,380,10,10,http://httpbin.org/post,279,0,0
+1776661078080,279,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1075,380,10,10,null,279,1430,0
+1776661079660,458,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,670,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=5&size=20&sort=sales_desc,458,0,0
+1776661079222,458,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,670,176,10,10,null,458,444,0
+1776661080235,318,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,664,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=4&size=20&sort=sales_desc,318,0,0
+1776661079155,318,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,664,173,10,10,null,318,1080,0
+1776661080556,354,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,556,164,10,10,http://httpbin.org/get,354,0,0
+1776661076451,354,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,556,164,10,10,null,354,4106,0
+1776661077955,3015,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,898,346,10,10,null,0,0,307
+1776661080387,583,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,898,346,10,10,http://httpbin.org/post,583,0,307
+1776661080792,291,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1077,381,10,10,http://httpbin.org/post,291,0,0
+1776661078958,291,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1077,381,10,10,null,291,1835,0
+1776661079789,1444,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,282
+1776661080663,570,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,http://httpbin.org/post,570,0,282
+1776661081436,274,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1074,380,10,10,http://httpbin.org/post,274,0,0
+1776661080124,274,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1074,380,10,10,null,274,1312,0
+1776661081370,612,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,557,164,10,10,http://httpbin.org/get,612,0,0
+1776661079598,612,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,557,164,10,10,null,612,1773,0
+1776661081084,965,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,10,10,null,0,0,285
+1776661081448,601,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,10,10,http://httpbin.org/post,601,0,285
+1776661077775,4291,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,287
+1776661081238,828,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,http://httpbin.org/post,828,0,287
+1776661081896,274,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,555,162,10,10,http://httpbin.org/get,274,0,0
+1776661080971,274,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,555,162,10,10,null,274,925,0
+1776661082455,503,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,555,162,10,10,http://httpbin.org/get,503,0,0
+1776661079774,503,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,555,162,10,10,null,503,2681,0
+1776661082593,634,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1068,377,10,10,http://httpbin.org/post,634,0,0
+1776661080553,634,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1068,377,10,10,null,634,2040,0
+1776661083058,407,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,669,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=3&size=20&sort=sales_desc,407,0,0
+1776661081983,407,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,669,175,10,10,null,407,1075,0
+1776661083818,282,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,554,162,10,10,http://httpbin.org/get,282,0,0
+1776661079526,282,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,554,162,10,10,null,282,4292,0
+1776661083953,278,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,http://httpbin.org/get,278,0,0
+1776661082067,278,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,278,1887,0
+1776661083992,285,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,10,10,http://httpbin.org/get,285,0,0
+1776661081234,285,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,10,10,null,285,2759,0
+1776661083871,560,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,668,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=4&size=20&sort=sales_desc,560,0,0
+1776661080911,560,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,668,175,10,10,null,560,2961,0
+1776661084702,285,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,879,384,10,10,http://httpbin.org/post,285,0,0
+1776661083465,285,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,879,384,10,10,null,285,1237,0
+1776661084821,287,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,555,162,10,10,http://httpbin.org/get,287,0,0
+1776661082050,287,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,555,162,10,10,null,287,2772,0
+1776661084368,1082,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,665,173,10,10,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=4&size=20&sort=sales_desc,1082,0,0
+1776661082170,1082,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,665,173,10,10,null,1082,2199,0
+1776661084371,1088,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,673,177,10,10,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=5&size=20&sort=sales_desc,1088,0,0
+1776661082959,1088,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,673,177,10,10,null,1088,1413,0
+1776661086608,285,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,671,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=2&size=20&sort=sales_desc,285,0,0
+1776661084278,285,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,671,176,10,10,null,285,2330,0
+1776661083228,3807,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,898,346,10,10,null,0,0,290
+1776661086432,603,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,898,346,10,10,http://httpbin.org/post,603,0,290
+1776661086931,293,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,1077,381,10,10,http://httpbin.org/post,293,0,0
+1776661085460,293,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,1077,381,10,10,null,293,1471,0
+1776661084988,2389,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,897,346,10,10,null,0,0,325
+1776661086782,595,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,897,346,10,10,http://httpbin.org/post,595,0,325
+1776661087151,288,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1069,377,10,10,http://httpbin.org/post,288,0,0
+1776661085451,288,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1069,377,10,10,null,288,1701,0
+1776661086943,654,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,878,384,10,10,http://httpbin.org/post,654,0,0
+1776661084432,654,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,878,384,10,10,null,654,2512,0
+1776661087434,275,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,671,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=4&size=20&sort=sales_desc,275,0,0
+1776661084232,275,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,671,176,10,10,null,275,3203,0
+1776661081711,6111,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,898,346,10,10,null,0,0,290
+1776661083814,4008,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,898,346,10,10,http://httpbin.org/post,4008,0,290
+1776661088443,275,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,1075,380,10,10,http://httpbin.org/post,275,0,0
+1776661087710,275,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,1075,380,10,10,null,275,734,0
+1776661088669,278,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,672,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=4&size=20&sort=sales_desc,278,0,0
+1776661084100,278,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,672,177,10,10,null,278,4570,0
+1776661087374,2178,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,673,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=2&size=20&sort=sales_desc,2178,0,0
+1776661085109,2178,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,673,177,10,10,null,2178,2265,0
+1776661089486,526,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,1075,380,10,10,http://httpbin.org/post,526,0,0
+1776661086893,526,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,1075,380,10,10,null,526,2594,0
+1776661087440,2604,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,897,346,10,10,null,0,0,284
+1776661089478,566,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,897,346,10,10,http://httpbin.org/post,566,0,284
+1776661089138,1416,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,555,162,10,10,http://httpbin.org/get,1416,0,0
+1776661087823,1416,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,555,162,10,10,null,1416,1315,0
+1776661087225,3598,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,897,346,10,10,null,0,0,277
+1776661089973,850,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,897,346,10,10,http://httpbin.org/post,850,0,277
+1776661087598,3429,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,897,346,10,10,null,0,0,267
+1776661090124,903,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,897,346,10,10,http://httpbin.org/post,903,0,267
+1776661088719,2882,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,898,346,10,10,null,0,0,281
+1776661091036,565,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,898,346,10,10,http://httpbin.org/post,565,0,281
+1776661091234,519,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,554,162,10,10,http://httpbin.org/get,519,0,0
+1776661091028,519,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,554,162,10,10,null,519,206,0
+1776661091769,277,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,554,162,10,10,http://httpbin.org/get,277,0,0
+1776661090045,277,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,554,162,10,10,null,277,1724,0
+1776661091815,286,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,671,176,10,10,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=4&size=20&sort=sales_desc,286,0,0
+1776661090554,286,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,671,176,10,10,null,286,1261,0
+1776661091536,1188,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,556,164,10,10,http://httpbin.org/get,1187,0,0
+1776661090824,1188,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,556,164,10,10,null,1187,712,0
+1776661092611,287,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,1079,382,10,10,http://httpbin.org/post,287,0,0
+1776661089552,287,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,1079,382,10,10,null,287,3060,0
+1776661091372,2137,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,554,162,10,10,http://httpbin.org/get,2137,0,0
+1776661087378,2137,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,554,162,10,10,null,2137,3994,0
+1776661092331,1294,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,1078,382,10,10,http://httpbin.org/post,1294,0,0
+1776661088948,1294,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,1078,382,10,10,null,1294,3384,0
+1776661090423,3773,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,555,162,10,10,http://httpbin.org/get,3773,0,0
+1776661087036,3773,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,555,162,10,10,null,3773,3388,0
+1776661090013,4255,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,898,346,10,10,null,0,0,2279
+1776661091398,2870,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,898,346,10,10,http://httpbin.org/post,2870,0,2279
+1776661094751,346,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,668,175,10,10,http://httpbin.org/get?keyword=product_name&page=1&category=2&size=20&sort=sales_desc,346,0,0
+1776661092724,346,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,668,175,10,10,null,346,2028,0
+1776661094590,544,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,672,177,10,10,http://httpbin.org/get?keyword=MacBook+Pro+M3&page=1&category=2&size=20&sort=sales_desc,544,0,0
+1776661091754,544,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,672,177,10,10,null,544,2837,0
+1776661093861,1364,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,670,176,10,10,http://httpbin.org/get?keyword=iPhone+15+Pro&page=1&category=1&size=20&sort=sales_desc,1364,0,0
+1776661092046,1364,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,670,176,10,10,null,1364,1815,0
+1776661094891,494,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,555,162,10,10,http://httpbin.org/get,494,0,0
+1776661091602,494,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,555,162,10,10,null,494,3290,0
+1776661095162,286,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-2,text,true,,1078,382,10,10,http://httpbin.org/post,286,0,0
+1776661095135,286,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-2,,true,,1078,382,10,10,null,286,27,0
+1776661095448,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-2,,true,,0,0,10,10,null,0,0,0
+1776661095591,285,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,672,177,9,9,http://httpbin.org/get?keyword=Apple+Watch+S9&page=1&category=5&size=20&sort=sales_desc,284,0,0
+1776661093509,285,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,672,177,9,9,null,284,2082,0
+1776661095730,288,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-4,text,true,,1075,380,9,9,http://httpbin.org/post,288,0,0
+1776661092101,288,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-4,,true,,1075,380,9,9,null,288,3630,0
+1776661096019,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-4,,true,,0,0,9,9,null,0,0,0
+1776661095984,273,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-7,text,true,,1076,381,8,8,http://httpbin.org/post,273,0,0
+1776661095876,273,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-7,,true,,1076,381,8,8,null,273,109,0
+1776661096258,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-7,,true,,0,0,8,8,null,0,0,0
+1776661093627,2650,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-5,,true,,897,346,7,7,null,0,0,268
+1776661095707,570,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-5,text,true,,897,346,7,7,http://httpbin.org/post,570,0,268
+1776661096278,0,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776661092899,4045,01_用户登录模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-6,,true,,898,346,6,6,null,0,0,277
+1776661095638,1306,01_登录接口,200,OK,jp@gc - Stepping Thread Group 1-6,text,true,,898,346,6,6,http://httpbin.org/post,1306,0,277
+1776661096945,0,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776661097053,422,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,665,173,5,5,http://httpbin.org/get?keyword=iPad+Air+5&page=1&category=5&size=20&sort=sales_desc,422,0,0
+1776661094197,422,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,665,173,5,5,null,422,2856,0
+1776661097225,288,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-3,text,true,,1074,380,5,5,http://httpbin.org/post,288,0,0
+1776661095225,288,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-3,,true,,1074,380,5,5,null,288,2000,0
+1776661097514,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-3,,true,,0,0,5,5,null,0,0,0
+1776661097428,288,03_搜索商品,200,OK,jp@gc - Stepping Thread Group 1-9,text,true,,671,176,4,4,http://httpbin.org/get?keyword=AirPods+Pro+2&page=1&category=2&size=20&sort=sales_desc,288,0,0
+1776661095386,288,03_商品搜索模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-9,,true,,671,176,4,4,null,288,2042,0
+1776661097717,0,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1776661097589,325,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-8,text,true,,878,384,3,3,http://httpbin.org/post,325,0,0
+1776661095098,325,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-8,,true,,878,384,3,3,null,325,2491,0
+1776661097915,0,01_用户登录模块,,,jp@gc - Stepping Thread Group 1-8,,true,,0,0,3,3,null,0,0,0
+1776661098526,291,04_创建订单,200,OK,jp@gc - Stepping Thread Group 1-10,text,true,,1069,377,2,2,http://httpbin.org/post,291,0,0
+1776661097475,291,04_下单支付模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-10,,true,,1069,377,2,2,null,291,1052,0
+1776661096040,3625,02_获取首页数据,200,OK,jp@gc - Stepping Thread Group 1-1,text,true,,555,162,1,1,http://httpbin.org/get,3625,0,0
+1776661094269,3625,02_首页浏览模块,200,"Number of samples in transaction : 1, number of failing samples : 0",jp@gc - Stepping Thread Group 1-1,,true,,555,162,1,1,null,3625,1772,0
